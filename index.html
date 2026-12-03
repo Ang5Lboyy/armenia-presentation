@@ -35,6 +35,15 @@
     </nav>
 
     <main id="presentation">
+      <section class="slide media-slide audio-intro" id="audio-intro" aria-label="Երաժշտական նախաբան">
+        <div class="media-slide__content reveal">
+          <p class="eyebrow">ԵՐԱԺՇՏԱԿԱՆ ՆԱԽԱԲԱՆ</p>
+          <h1>Սկսենք <em>օրհներգով</em></h1>
+          <p>Սեղմեք կոճակը՝ ձայնագրությունը միացնելու համար։ Երաժշտության ավարտից հետո կբացվի առաջին սահիկը։</p>
+          <button class="media-slide__play" id="start-audio" type="button">▶ Նվագարկել</button>
+        </div>
+      </section>
+
       <section class="slide hero" id="slide-1" data-slide="1">
         <div class="hero__image" role="img" aria-label="Հայաստանի դրոշը, Մայր Հայաստան հուշարձանը և Արարատ լեռը"></div>
         <div class="hero__veil"></div>
@@ -93,6 +102,16 @@
         </div>
       </section>
 
+      <section class="slide media-slide video-slide" id="video-before-slide-6" aria-label="Տեսանյութ՝ վեցերորդ սահիկից առաջ">
+        <div class="video-slide__frame">
+          <video controls preload="metadata" playsinline>
+            <source src="Video3.mp4" type="video/mp4" />
+            Ձեր դիտարկիչը չի աջակցում տեսանյութի ցուցադրմանը։
+          </video>
+        </div>
+        <p class="video-slide__caption">Տեսանյութ</p>
+      </section>
+
       <section class="slide slide--photo government" id="slide-6" data-slide="6">
         <div class="slide__media slide__media--6" role="img" aria-label="Սահիկ 6"></div>
         <div class="slide__veil"></div>
@@ -134,6 +153,16 @@
         </div>
       </section>
 
+      <section class="slide media-slide video-slide" id="video-before-slide-10" aria-label="Տեսանյութ՝ վերջին սահիկից առաջ">
+        <div class="video-slide__frame">
+          <video controls preload="metadata" playsinline>
+            <source src="Video4.mp4" type="video/mp4" />
+            Ձեր դիտարկիչը չի աջակցում տեսանյութի ցուցադրմանը։
+          </video>
+        </div>
+        <p class="video-slide__caption">Տեսանյութ</p>
+      </section>
+
       <section class="slide slide--photo conclusion" id="slide-10" data-slide="10">
         <div class="slide__media slide__media--10" role="img" aria-label="Սահիկ 10"></div>
         <div class="slide__veil"></div>
@@ -151,7 +180,7 @@
       <button id="previous" type="button" aria-label="Նախորդ սահիկ">← <span>Նախորդ</span></button>
       <button id="next" type="button" aria-label="Հաջորդ սահիկ"><span>Հաջորդ</span> →</button>
     </div>
-    <audio id="background-audio" preload="none"></audio>
+    <audio id="background-audio" src="Audio.mp3" preload="metadata"></audio>
     <script src="script.js"></script>
   </body>
 </html>

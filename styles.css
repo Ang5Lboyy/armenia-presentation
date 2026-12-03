@@ -291,6 +291,86 @@ h2 {
     linear-gradient(0deg, rgba(8, 16, 30, .4), transparent 55%);
 }
 
+/* ——— Audio and video interludes ——— */
+.media-slide {
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: #081527;
+}
+
+.audio-intro {
+  background:
+    radial-gradient(circle at 18% 15%, rgba(216, 173, 97, .23), transparent 30%),
+    radial-gradient(circle at 85% 80%, rgba(47, 94, 144, .45), transparent 38%),
+    #081527;
+}
+
+.media-slide__content {
+  max-width: 58rem;
+  text-align: center;
+}
+
+.media-slide__content h1 {
+  margin: 0 0 1.6rem;
+  color: #fff;
+  font-family: var(--serif);
+  font-size: clamp(3rem, 7vw, 7.5rem);
+  line-height: 1.05;
+}
+
+.media-slide__content h1 em { color: var(--gold); font-style: normal; }
+
+.media-slide__content > p:last-of-type {
+  max-width: 44rem;
+  margin: 0 auto 2rem;
+  color: rgba(255, 255, 255, .82);
+  font-size: clamp(1rem, 1.3vw, 1.3rem);
+  line-height: 1.7;
+}
+
+.media-slide__play {
+  border: 1px solid rgba(216, 173, 97, .85);
+  border-radius: 3rem;
+  padding: .9rem 1.5rem;
+  color: #111c2d;
+  background: var(--gold);
+  font: 700 1rem var(--sans);
+  cursor: pointer;
+  transition: transform .2s ease, background .2s ease;
+}
+
+.media-slide__play:hover { background: #edc77f; transform: translateY(-2px); }
+
+.video-slide { padding: clamp(5rem, 9vh, 7rem) clamp(1rem, 5vw, 5rem); }
+
+.video-slide__frame {
+  width: min(100%, 110rem);
+  max-height: 76svh;
+  background: #000;
+  border: 1px solid rgba(216, 173, 97, .35);
+  box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, .4);
+}
+
+.video-slide video {
+  display: block;
+  width: 100%;
+  max-height: 76svh;
+  object-fit: contain;
+}
+
+.video-slide__caption {
+  position: absolute;
+  bottom: 1.7rem;
+  left: 50%;
+  margin: 0;
+  color: rgba(255, 255, 255, .66);
+  font-size: .75rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  transform: translateX(-50%);
+}
+
 /* ——— Hero ——— */
 .hero {
   align-items: flex-end;
@@ -686,6 +766,12 @@ h2 {
   .hero__people { font-size: 1.02rem; line-height: 1.55; }
 
   .slide__title h2 { font-size: clamp(2.1rem, 10vw, 3.2rem); }
+
+  .media-slide__content h1 { font-size: clamp(2.5rem, 12vw, 4rem); }
+  .media-slide__content > p:last-of-type { font-size: .95rem; }
+  .video-slide { padding-inline: .75rem; }
+  .video-slide__frame,
+  .video-slide video { max-height: 68svh; }
 
   .assembly__orbit {
     right: -6rem;
