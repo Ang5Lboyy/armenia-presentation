@@ -14,7 +14,7 @@
     <header class="topbar" aria-label="Նավարկում">
       <a class="brand" href="#slide-1" aria-label="Սկիզբ">ՀՀ</a>
       <div class="topbar__right">
-        <span class="slide-count"><b id="current-slide">01</b><i></i><span>10</span></span>
+        <span class="slide-count"><b id="current-slide">01</b><i></i><span>12</span></span>
         <button class="sound-control" id="sound-control" type="button" disabled aria-label="Երաժշտությունը դեռ հասանելի չէ">
           <span class="sound-icon">♪</span><span id="sound-label">Երաժշտությունը՝ շուտով</span>
         </button>
@@ -32,6 +32,8 @@
       <a href="#slide-8" class="rail__dot" aria-label="Սահիկ 8"></a>
       <a href="#slide-9" class="rail__dot" aria-label="Սահիկ 9"></a>
       <a href="#slide-10" class="rail__dot" aria-label="Սահիկ 10"></a>
+      <a href="#slide-11" class="rail__dot" aria-label="Սահիկ 11"></a>
+      <a href="#slide-12" class="rail__dot" aria-label="Սահիկ 12"></a>
     </nav>
 
     <main id="presentation">
@@ -58,7 +60,7 @@
             <p>Դասարան՝ 9 դասարան</p>
             <p>Ղեկավար՝ Սուսաննա Ավետիսյան</p>
           </div>
-          <p class="hero__people">Մասնակիցներ՝ Լուիզա Պետիկյան, Անգել Բարսեղյան, Մարինա Մարազյան, Հարութ Դոդոզյան, Լուսինե Տեր֊Ղուկասյան, Ռաֆֆի Ազատյան, Գարիկ Ալավերդյան, Արեգ [ազգանուն], Գևորգ [ազգանուն]</p>
+          <p class="hero__people">Մասնակիցներ՝ Լուիզա Պետիկյան, Անգել Բարսեղյան, Մարինա Մարազյան, Հարութ Դոդոզյան, Լուսինե Տեր֊Ղուկասյան, Ռաֆֆի Ազատյան, Գարիկ Ալավերդյան, Արեգ Իսկանդարյան, Գևորգ Հովսեփյան</p>
         </div>
       </section>
 
@@ -102,7 +104,17 @@
         </div>
       </section>
 
-      <section class="slide media-slide video-slide" id="video-before-slide-6" aria-label="Տեսանյութ՝ վեցերորդ սահիկից առաջ">
+      <section class="slide slide--photo church" id="slide-6" data-slide="6">
+        <div class="slide__media slide__media--church" role="img" aria-label="Եկեղեցի"></div>
+        <div class="slide__veil"></div>
+        <div class="slide__number slide__number--light">06 <span>/ Եկեղեցի</span></div>
+        <div class="slide__title reveal">
+          <p class="eyebrow">ՀԱՎԱՏՔ ԵՎ ՄՇԱԿՈՒՅԹ</p>
+          <h2>Եկեղեցին՝<br /><em>հավատքի և մշակույթի</em><br />կենտրոն</h2>
+        </div>
+      </section>
+
+      <section class="slide media-slide video-slide" id="video-before-slide-7" aria-label="Տեսանյութ՝ յոթերորդ սահիկից առաջ">
         <div class="video-slide__frame">
           <video controls preload="metadata" playsinline>
             <source src="Video3.mp4" type="video/mp4" />
@@ -112,20 +124,30 @@
         <p class="video-slide__caption">Տեսանյութ</p>
       </section>
 
-      <section class="slide slide--photo government" id="slide-6" data-slide="6">
+      <section class="slide media-slide video-slide" id="video-after-slide-7" aria-label="Տեսանյութ՝ յոթերորդ սահիկից հետո">
+        <div class="video-slide__frame">
+          <video controls preload="metadata" playsinline>
+            <source src="harcazruyc.mp4" type="video/mp4" />
+            Ձեր դիտարկիչը չի աջակցում տեսանյութի ցուցադրմանը։
+          </video>
+        </div>
+        <p class="video-slide__caption">Տեսանյութ</p>
+      </section>
+
+      <section class="slide slide--photo government" id="slide-7" data-slide="7">
         <div class="slide__media slide__media--6" role="img" aria-label="Սահիկ 6"></div>
         <div class="slide__veil"></div>
-        <div class="slide__number slide__number--light">06 <span>/ Գործադիր և դատական իշխանություն</span></div>
+        <div class="slide__number slide__number--light">07 <span>/ Գործադիր և դատական իշխանություն</span></div>
         <div class="slide__title reveal">
           <p class="eyebrow">ՀԱՎԱՍԱՐԱԿՇՌՈՒԹՅՈՒՆ</p>
           <h2>Կառավարում,<br /><em>արդարադատություն,</em><br />կայունություն</h2>
         </div>
       </section>
 
-      <section class="slide slide--photo flag" id="slide-7" data-slide="7">
+      <section class="slide slide--photo flag" id="slide-8" data-slide="8">
         <div class="slide__media slide__media--7" role="img" aria-label="Սահիկ 7"></div>
         <div class="slide__veil"></div>
-        <div class="slide__number slide__number--light">07 <span>/ Պետական դրոշ</span></div>
+        <div class="slide__number slide__number--light">08 <span>/ Պետական դրոշ</span></div>
         <div class="slide__title reveal">
           <p class="eyebrow">ԵՐԵՔ ԳՈՒՅՆ, ՄԵԿ ԻՆՔՆՈՒԹՅՈՒՆ</p>
           <h2>Դրոշը՝<br /><em>ազատության</em><br />նշան</h2>
@@ -133,27 +155,33 @@
         <div class="flag__swatches" aria-label="Դրոշի գույներ"><span>Կարմիր</span><span>Կապույտ</span><span>Ծիրանագույն</span></div>
       </section>
 
-      <section class="slide slide--photo emblem" id="slide-8" data-slide="8">
-        <div class="slide__media slide__media--8" role="img" aria-label="Սահիկ 8"></div>
+      <section class="slide slide--photo emblem" id="slide-9" data-slide="9">
+        <div class="slide__media slide__media--8" role="img" aria-label="Հայաստանի զինանշան"></div>
         <div class="slide__veil"></div>
-        <div class="slide__number slide__number--light">08 <span>/ Պետական զինանշան</span></div>
+        <div class="slide__number slide__number--light">09 <span>/ Պետական զինանշան</span></div>
         <div class="slide__title reveal">
           <p class="eyebrow">ՊԱՏՄՈՒԹՅՈՒՆ ԵՎ ԺԱՌԱՆԳՈՒԹՅՈՒՆ</p>
           <h2>Զինանշանը՝<br /><em>պետականության</em><br />հիշողություն</h2>
         </div>
       </section>
 
-      <section class="slide slide--photo anthem" id="slide-9" data-slide="9">
-        <div class="slide__media slide__media--9" role="img" aria-label="Սահիկ 9"></div>
+      <section class="slide slide--photo extra-photo" id="slide-10" data-slide="10">
+        <div class="slide__media slide__media--extra-9" role="img" aria-label="Լուսանկար 8.jpg"></div>
         <div class="slide__veil"></div>
-        <div class="slide__number slide__number--light">09 <span>/ Պետական օրհներգ</span></div>
+        <div class="slide__number slide__number--light">10</div>
+      </section>
+
+      <section class="slide slide--photo anthem" id="slide-11" data-slide="11">
+        <div class="slide__media slide__media--9" role="img" aria-label="Սահիկ 10"></div>
+        <div class="slide__veil"></div>
+        <div class="slide__number slide__number--light">11 <span>/ Պետական օրհներգ</span></div>
         <div class="slide__title reveal">
           <p class="eyebrow">ՁԱՅՆ ՄԵՐ ՊԵՏԱԿԱՆՈՒԹՅԱՆ</p>
           <h2>«Մեր հայրենիք»</h2>
         </div>
       </section>
 
-      <section class="slide media-slide video-slide" id="video-before-slide-10" aria-label="Տեսանյութ՝ վերջին սահիկից առաջ">
+      <section class="slide media-slide video-slide" id="video-before-slide-12" aria-label="Տեսանյութ՝ վերջին սահիկից առաջ">
         <div class="video-slide__frame">
           <video controls preload="metadata" playsinline>
             <source src="Video4.mp4" type="video/mp4" />
@@ -163,10 +191,10 @@
         <p class="video-slide__caption">Տեսանյութ</p>
       </section>
 
-      <section class="slide slide--photo conclusion" id="slide-10" data-slide="10">
-        <div class="slide__media slide__media--10" role="img" aria-label="Սահիկ 10"></div>
+      <section class="slide slide--photo conclusion" id="slide-12" data-slide="12">
+        <div class="slide__media slide__media--10" role="img" aria-label="Սահիկ 11"></div>
         <div class="slide__veil"></div>
-        <div class="slide__number slide__number--light">10 <span>/ Եզրակացություն</span></div>
+        <div class="slide__number slide__number--light">12 <span>/ Եզրակացություն</span></div>
         <div class="conclusion__content reveal">
           <p class="eyebrow">ԵԶՐԱԿԱՑՈՒԹՅՈՒՆ</p>
           <h2>Պետությունը մեր<br /><em>պատասխանատվությունն</em> է։</h2>

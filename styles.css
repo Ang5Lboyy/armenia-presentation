@@ -257,14 +257,17 @@ h2 {
 .slide__media--2 { background-image: url("2.jpeg"); }
 
 .slide__media--council {
-  background-image: url("hh-xorhrdanishner.jpg");
+  background-image: url("matenadaran.jpg");
 }
+
+.slide__media--church { background-image: url("nkar1.jpg"); }
 
 .slide__media--4 { background-image: url("4.jpg"); }
 .slide__media--5 { background-image: url("5.jpeg"); }
 .slide__media--6 { background-image: url("6.jpeg"); }
-.slide__media--7 { background-image: url("7.jpg"); }
-.slide__media--8 { background-image: url("8.jpg"); }
+.slide__media--7 { background-image: url("Flag-Of-Armenia.jpg"); }
+.slide__media--8 { background-image: url("zinanshan.jpg"); }
+.slide__media--extra-9 { background-image: url("8.jpg"); }
 .slide__media--9 { background-image: url("9.jpg"); }
 .slide__media--10 { background-image: url("10.jpg"); }
 
